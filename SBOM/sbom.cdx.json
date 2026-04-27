@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://radcli.github.io/radcli/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND UMich-Merit AND HPND-Fenneberg-Livingston"
+          }
+        }
+      ],
+      "name": "radcli",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "radcli"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:1.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5ffc5068ae2aca11806b0a47ed0f605fc8c3861dc0a5fd4aec11bde505dcf2fb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cb63f3c25d6647da085b23bfb319778fc5c2c5a8615aa5fa4fd4e254f01c733c"
+        }
+      ],
+      "purl": "pkg:rpm/radcli@1.4.0-1?epoch=1",
+      "type": "library",
+      "version": "1.4.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b0e2fef60800cc5cd2123db5ccca967f44735f3fb1b8f36adf3d32fefc0f26aa"
+        }
+      ],
+      "name": "radcli-1.4.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/radcli/radcli/releases/download/1.4.0/radcli-1.4.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "radcli-1.4.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://radcli.github.io/radcli/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND UMich-Merit AND HPND-Fenneberg-Livingston"
+          }
+        }
+      ],
+      "name": "radcli",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "radcli"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:1.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5ffc5068ae2aca11806b0a47ed0f605fc8c3861dc0a5fd4aec11bde505dcf2fb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cb63f3c25d6647da085b23bfb319778fc5c2c5a8615aa5fa4fd4e254f01c733c"
+        }
+      ],
+      "purl": "pkg:rpm/radcli@1.4.0-1?epoch=1",
+      "type": "library",
+      "version": "1.4.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

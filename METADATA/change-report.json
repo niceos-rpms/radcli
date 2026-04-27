@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "radcli",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "evr": {
+        "changed": false,
+        "new": "1:1.4.0-1",
+        "old": "1:1.4.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "radcli",
+        "old": "radcli"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.4.0",
+        "old": "1.4.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "radcli-1.4.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5ffc5068ae2aca11806b0a47ed0f605fc8c3861dc0a5fd4aec11bde505dcf2fb",
+      "exists_in_core": true,
+      "new_sha256": "5ffc5068ae2aca11806b0a47ed0f605fc8c3861dc0a5fd4aec11bde505dcf2fb",
+      "old_lock_sha256": "5ffc5068ae2aca11806b0a47ed0f605fc8c3861dc0a5fd4aec11bde505dcf2fb"
+    },
+    "spec_file": "radcli.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "radcli",
+  "run_id": "20260427T175349Z"
+}

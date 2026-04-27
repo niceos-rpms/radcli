@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "radcli-1.4.0.tar.gz",
+      "gost12": "1a4096970e9c9d8842334a9fdf5ba2a396647b2ff8383b7e675455c741ee5aab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "radcli-1.4.0.tar.gz",
+      "remote_url": "https://github.com/radcli/radcli/releases/download/1.4.0/radcli-1.4.0.tar.gz",
+      "sha256": "b0e2fef60800cc5cd2123db5ccca967f44735f3fb1b8f36adf3d32fefc0f26aa",
+      "size": 607222,
+      "token": "https://github.com/radcli/radcli/releases/download/1.4.0/radcli-1.4.0.tar.gz",
+      "wanted": "radcli-1.4.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "radcli",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:1.4.0-1",
+    "name": "radcli",
+    "release": "1",
+    "version": "1.4.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "radcli.spec",
+    "gost12": "b556d24fbe137479fddb636143333482701a5d8d560df0eda87a9b4161bd1e18",
+    "preprocessed_sha256": "ef1579d231e3a981ada20d49f4d8328dd430efe4a1a5a58c88d033c42c734b46",
+    "sha256": "5ffc5068ae2aca11806b0a47ed0f605fc8c3861dc0a5fd4aec11bde505dcf2fb"
+  }
+}
